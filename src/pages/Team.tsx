@@ -9,7 +9,7 @@ export default function TeamPage() {
       <Navbar />
       <main className="min-h-screen bg-white dark:bg-gray-900 bg-opacity-30 dark:bg-opacity-10 backdrop-blur-sm relative overflow-hidden">
         <CoreTeam />
-        <CoordinatorTeam />
+        {/* <CoordinatorTeam /> */}
       </main>
       <Footer />
     </>
